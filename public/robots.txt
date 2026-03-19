@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://torquay.gr8ful.dev/sitemap.xml

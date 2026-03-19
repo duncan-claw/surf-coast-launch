@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://torquay.gr8ful.dev/sitemap.xml
+Sitemap: https://duncan-claw.github.io/surf-coast-launch/sitemap.xml
